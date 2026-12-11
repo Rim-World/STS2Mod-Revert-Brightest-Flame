@@ -21,7 +21,7 @@
 | 2026-11-13 10:21 | `02-发布包/RevertBrightestFlame.v1.1.2.zip` | 1.1.2 | 233 KB（238,840 B） | GitHub Release v1.1.2 安装包；dll + pck + json + pdb |
 | 2026-11-13 10:21 | `02-发布包/RevertBrightestFlameSourceCode.v1.1.2.zip` | 1.1.2 | 138 KB（141,134 B） | v1.1.2 源码包；排除 `.godot/`、`bin/`、`obj/` 与二进制产物 |
 | 2026-12-11 19:47 | `02-发布包/RevertBrightestFlame.v1.1.3.zip` | 1.1.3 | 260 KB（266,240 B） | GitHub Release v1.1.3 安装包；dll + pck + json + pdb |
-| 2026-12-11 19:47 | `02-发布包/RevertBrightestFlameSourceCode.v1.1.3.zip` | 1.1.3 | 200 KB（204,800 B） | v1.1.3 源码包；排除 `.godot/`、`bin/`、`obj/` 与二进制产物 |
+| 2026-12-11 19:47 | `02-发布包/RevertBrightestFlameSourceCode.v1.1.3.zip` | 1.1.3 | 200 KB（204,800 B） | v1.1.3 源码包；排除 `.godot/`、`bin/`、`obj/` 与二进制产物；SHA-256 `514c62c0…4b08e3` |
 | 2026-12-11 | GitHub Release `v1.1.3` | 1.1.3 | 两个资产 | <https://github.com/Rim-World/STS2Mod-Revert-Brightest-Flame/releases/tag/v1.1.3>（发布后回填） |
 
 ## 产物构成
