@@ -20,9 +20,9 @@
 | 2026-11-01 | `02-发布包/RevertBrightestFlameSourceCode.zip` | 1.1.1 | 144 KB（147,382 B） | Release `v1.1.1` 源码包：C#/Godot 工程 + 16 语言 `cards.json`，已排除 `.godot/`、`bin/`、`obj/` 与 dll/pck/pdb |
 | 2026-11-13 10:21 | `02-发布包/RevertBrightestFlame.v1.1.2.zip` | 1.1.2 | 233 KB（238,840 B） | GitHub Release v1.1.2 安装包；dll + pck + json + pdb |
 | 2026-11-13 10:21 | `02-发布包/RevertBrightestFlameSourceCode.v1.1.2.zip` | 1.1.2 | 138 KB（141,134 B） | v1.1.2 源码包；排除 `.godot/`、`bin/`、`obj/` 与二进制产物 |
-| 2026-12-11 19:47 | `02-发布包/RevertBrightestFlame.v1.1.3.zip` | 1.1.3 | 260 KB（266,240 B） | GitHub Release v1.1.3 安装包；dll + pck + json + pdb |
-| 2026-12-11 19:47 | `02-发布包/RevertBrightestFlameSourceCode.v1.1.3.zip` | 1.1.3 | 200 KB（204,800 B） | v1.1.3 源码包；排除 `.godot/`、`bin/`、`obj/` 与二进制产物；SHA-256 `514c62c0…4b08e3` |
-| 2026-12-11 19:54 | GitHub Release `v1.1.3` | 1.1.3 | 两个资产（266,240 B + 204,800 B） | 已发布：<https://github.com/Rim-World/STS2Mod-Revert-Brightest-Flame/releases/tag/v1.1.3> |
+| 2026-12-11 20:05 | `02-发布包/RevertBrightestFlame.v1.1.3.zip` | 1.1.3 | 233 KB（238,764 B） | GitHub Release v1.1.3 安装包；dll + pck + json + pdb；标准 ZIP；SHA-256 `42d8c295…9c494a` |
+| 2026-12-11 20:05 | `02-发布包/RevertBrightestFlameSourceCode.v1.1.3.zip` | 1.1.3 | 137 KB（139,959 B） | v1.1.3 源码包；排除 `.godot/`、`bin/`、`obj/` 与二进制产物；标准 ZIP；SHA-256 `77fb2e42…2adb82` |
+| 2026-12-11 20:05 | GitHub Release `v1.1.3` | 1.1.3 | 两个资产（238,764 B + 139,959 B） | 已发布并重建为标准 ZIP：<https://github.com/Rim-World/STS2Mod-Revert-Brightest-Flame/releases/tag/v1.1.3> |
 
 ## 产物构成
 
