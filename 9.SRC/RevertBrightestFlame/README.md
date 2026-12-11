@@ -22,7 +22,7 @@ This mod affects save files: while the mod is enabled, "Brightest Flame" cards i
 
 This mod does not depend on any base mod.
 
-This mod only supports version 0.111.1 and above; it does not support 0.111.0, 0.110 and below, because the card does not need to be reverted there. Versions 0.111.1 and 0.115 are verified; 0.114 is not supported.
+This mod only supports version 0.111.1 and above; it does not support 0.111.0, 0.110 and below, because the card does not need to be reverted there. Assembly-level compatibility is verified for 0.111.1 and 0.115; in-game combat is pending acceptance; 0.114 is not supported.
 
 When the game starts, the mod checks the game version and whether the Brightest Flame card exists in the game package; it disables itself automatically if the version is below 0.111.1 or if the Brightest Flame card has been removed.
 

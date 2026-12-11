@@ -7,7 +7,7 @@
 - 当前版本：**1.1.3**
 - mod id：`RevertBrightestFlame`；作者：再玩小卡组找人弄你
 - 游戏要求：Slay the Spire 2 **0.111.1 及以上**（清单 `min_game_version = "0.111.1"`）；
-  当前验证 0.111.1 与 0.115，0.114 不在支持范围
+  已做程序集级验证 0.111.1 与 0.115；实机战斗结算待验收；0.114 不在支持范围
 - 仓库：<https://github.com/Rim-World/STS2Mod-Revert-Brightest-Flame>
 - 许可：MIT（见 [LICENSE](LICENSE)）
 
