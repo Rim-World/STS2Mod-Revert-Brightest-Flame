@@ -1,6 +1,6 @@
 # 构建产物与发布包索引
 
-> 最后更新：2026-12-11
+> 最后更新：2026-12-12
 > 本目录内容不入库（`.gitignore` 已忽略，仅保留本文件）。
 
 ## 构建产物快照
@@ -23,6 +23,7 @@
 | 2026-12-11 20:05 | `02-发布包/RevertBrightestFlame.v1.1.3.zip` | 1.1.3 | 233 KB（238,764 B） | GitHub Release v1.1.3 安装包；dll + pck + json + pdb；标准 ZIP；SHA-256 `42d8c295…9c494a` |
 | 2026-12-11 20:05 | `02-发布包/RevertBrightestFlameSourceCode.v1.1.3.zip` | 1.1.3 | 137 KB（139,959 B） | v1.1.3 源码包；排除 `.godot/`、`bin/`、`obj/` 与二进制产物；标准 ZIP；SHA-256 `77fb2e42…2adb82` |
 | 2026-12-11 20:05 | GitHub Release `v1.1.3` | 1.1.3 | 两个资产（238,764 B + 139,959 B） | 已发布并重建为标准 ZIP：<https://github.com/Rim-World/STS2Mod-Revert-Brightest-Flame/releases/tag/v1.1.3> |
+| 2026-12-12 | Steam 创意工坊 `3783912778` | 1.1.3 | — | 已发布；用户确认。链接：<https://steamcommunity.com/sharedfiles/filedetails/?id=3783912778> |
 
 ## 产物构成
 

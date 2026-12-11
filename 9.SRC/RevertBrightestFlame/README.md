@@ -4,9 +4,9 @@ English | [中文](README.zh.md)
 
 ## 1\. Effects
 
-Changes the Max HP lost each time the "Brightest Flame" card is played from 2 to 1 ( the original value in versions 0.99 to 0.110 ).
+Changes the Max HP lost each time the "Brightest Flame" card is played from 2 to 1 (the original value in versions 0.99 to 0.110).
 
-All other effects remain unchanged: 0 cost, gain 2 Energy, draw 2 cards; on upgrade, Energy and card draw each increase by 1, and the Max HP loss remains 1.
+All other effects remain unchanged: 0 cost, gain 2 Energy, draw 2 cards; on upgrade, Energy and card draw each increase by 1.
 
 This mod works by modifying the original "Brightest Flame" card directly, rather than creating a new card and disabling the old one.
 
@@ -22,11 +22,11 @@ This mod affects save files: while the mod is enabled, "Brightest Flame" cards i
 
 This mod does not depend on any base mod.
 
-This mod only supports version 0.111.1 and above; it does not support 0.111.0, 0.110 and below, because the card does not need to be reverted there. Assembly-level compatibility is verified for 0.111.1 and 0.115; in-game combat is pending acceptance; 0.114 is not supported.
+This mod only supports version 0.111.1 and above. It does not support 0.111.0, 0.110 and below, because Brightest Flame does not need to be reverted in those versions. In-game combat has been verified on 0.111.1 and 0.115; 0.114 is not supported.
 
 When the game starts, the mod checks the game version and whether the Brightest Flame card exists in the game package; it disables itself automatically if the version is below 0.111.1 or if the Brightest Flame card has been removed.
 
-Version 0.115 removed `BrightestFlame.ExtraHoverTips` and now adds the energy hover tip from the description automatically. The mod relies on that behavior on 0.115 and on the official override on 0.111.1; both show exactly one energy tip.
+Version 0.115 removed `BrightestFlame.ExtraHoverTips`, so this mod relies on the game's built-in behavior of adding the energy hover tip from the description; 0.111.1 still uses the official override. Both versions show exactly one energy tip.
 
 In theory, as long as there are no major API updates or card changes, this mod should automatically adapt to new versions without any modification.
 
@@ -40,7 +40,7 @@ However, compatibility is not guaranteed with pirated copies, modified versions,
 
 ## 5\. Credits
 
-This mod was made with Deepseek Harness (WebUI) + DeepSeek V4 Flash (0731 GA). Thanks to Saint Liang.
+This mod was made with oh my pi + DeepSeek V4.1 Flash (1017). Thanks to Saint Liang.
 
 Thanks to the Slay the Spire 2 team for their efforts to make modding easier for players.
 
@@ -50,4 +50,8 @@ Thanks to the Baselib developers for their documentation.
 
 Open-source repository: https://github.com/Rim-World/STS2Mod-Revert-Brightest-Flame
 
-Feel free to leave your comments and feedback in the comment section.
+You can leave your comments and feedback in the comment section, or submit issues and pull requests on GitHub.
+
+The repository provides complete development documentation and development process records, and is open-sourced under the MIT License.
+
+If this project is abandoned, you can directly carry out secondary development.

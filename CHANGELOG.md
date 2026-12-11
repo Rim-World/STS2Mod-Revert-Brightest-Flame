@@ -20,6 +20,11 @@
 - 形状守卫补检 `BrightestFlame.CanonicalVars`、`CardEnergyCost.Canonical`、`CardEnergyCost._card`。
 - 清单与程序集版本 `1.1.2` → `1.1.3`。
 
+### 发布
+
+- 2026-12-11：GitHub Release `v1.1.3` 发布。
+- 2026-12-12：Steam 创意工坊 v1.1.3 发布；用户确认游戏内测试无问题。
+
 ## [1.1.2] - 2026-11-13
 
 ### 修复
