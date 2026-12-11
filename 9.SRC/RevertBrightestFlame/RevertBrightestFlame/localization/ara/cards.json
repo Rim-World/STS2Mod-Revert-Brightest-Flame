@@ -1,0 +1,4 @@
+{
+  "RE_BRIGHTEST_FLAME.description": "اكسب {Energy:energyIcons()}.\nاسحب {Cards:diff()} {Cards:plural:بطاقة|بطاقات}.\nاخسر {MaxHp:diff()} من الصحة القصوى.",
+  "RE_BRIGHTEST_FLAME.title": "أشدّ لهبًا"
+}

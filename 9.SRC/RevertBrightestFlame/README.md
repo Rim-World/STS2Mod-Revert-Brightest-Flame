@@ -22,11 +22,11 @@ This mod affects save files: while the mod is enabled, "Brightest Flame" cards i
 
 This mod does not depend on any base mod.
 
-This mod only supports version 0.111.0 and above; it does not support versions 0.110 and below, because in those versions Brightest Flame does not need to be reverted.
+This mod only supports version 0.111.1 and above; it does not support 0.111.0, 0.110 and below, because the card does not need to be reverted there. Versions 0.111.1 and 0.115 are verified; 0.114 is not supported.
 
-When the game starts, the mod checks the game version and whether the Brightest Flame card exists in the game package; it disables itself automatically if the version is below 0.111.0 or if the Brightest Flame card has been removed.
+When the game starts, the mod checks the game version and whether the Brightest Flame card exists in the game package; it disables itself automatically if the version is below 0.111.1 or if the Brightest Flame card has been removed.
 
-This mod does not check the game branch, so if the version number of the Default branch ever reaches 111, the mod will take effect automatically.
+Version 0.115 removed `BrightestFlame.ExtraHoverTips` and now adds the energy hover tip from the description automatically. The mod relies on that behavior on 0.115 and on the official override on 0.111.1; both show exactly one energy tip.
 
 In theory, as long as there are no major API updates or card changes, this mod should automatically adapt to new versions without any modification.
 

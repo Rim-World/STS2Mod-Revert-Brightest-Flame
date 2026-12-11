@@ -1,6 +1,7 @@
 using System;
 using System.Reflection;
 using HarmonyLib;
+using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Logging;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Cards;
@@ -36,9 +37,11 @@ public static class BrightestFlameShapeGuard
                 && AccessTools.PropertyGetter(typeof(CardModel), "TitleLocString") != null
                 && AccessTools.PropertyGetter(typeof(CardModel), "Description") != null
                 && AccessTools.PropertyGetter(typeof(CardModel), "ShouldGlowGoldInternal") != null
+                && AccessTools.PropertyGetter(typeof(BrightestFlame), "CanonicalVars") != null
                 && AccessTools.Method(typeof(BrightestFlame), "OnPlay") != null
                 && AccessTools.Method(typeof(BrightestFlame), "OnUpgrade") != null
-                && AccessTools.PropertyGetter(typeof(BrightestFlame), "ExtraHoverTips") != null
+                && AccessTools.PropertyGetter(typeof(CardEnergyCost), "Canonical") != null
+                && AccessTools.Field(typeof(CardEnergyCost), "_card") != null
                 && CreatureCmdCompat.IsSupported;
         }
         catch

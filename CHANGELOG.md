@@ -4,6 +4,22 @@
 格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号遵循语义化版本。
 详细的分版本施工记录（含开发人员反馈、失败教训与提交编号）见 `5.ChangeLog/`。
 
+## [1.1.3] - 2026-12-11
+
+### 修复
+
+- 0.115 上补丁组整体失败：0.115 删除了 `BrightestFlame.ExtraHoverTips`，旧补丁目标不存在导致
+  `Harmony.PatchAll` 抛 `Undefined target method`，全部补丁未应用。
+- 删除悬停提示补丁与守卫中的对应检查；0.115 由 `CardModel.HoverTips` 依据描述中的 `:energyIcons(`
+  自动补能量提示，0.111.1 沿用官方 override，两种版本都只显示一条提示。
+
+### 变更
+
+- 清单最低游戏版本 `0.111.0` → `0.111.1`；当前支持 0.111.1 与 0.115，0.114 不再验证。
+- 新增阿拉伯语（ara）本地化；语言数 16 → 17。
+- 形状守卫补检 `BrightestFlame.CanonicalVars`、`CardEnergyCost.Canonical`、`CardEnergyCost._card`。
+- 清单与程序集版本 `1.1.2` → `1.1.3`。
+
 ## [1.1.2] - 2026-11-13
 
 ### 修复
