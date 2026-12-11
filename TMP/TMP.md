@@ -11,6 +11,7 @@
 | 2026-11-01 | `04-历史版本源码/RevertBrightestFlame（1.1版本存档）/` | v1.1 源码快照（含 `.godot/`、`obj/`，`OnPlay` 为字面量版本） | 目录 | 同上 | 原 `src/` |
 | 2026-11-18 | `05-工坊分支调整/` | 查询与修改 Steam 工坊物品 3783912778 的支持分支范围；含 Steamworks.NET 依赖、C# 工具、哈希记录、运行日志 | 目录 | 约 1.7 MB | 本次工坊分支调整 |
 | 2026-12-11 | `06-115适配/` | v0.115 适配的 0.111.1 对照程序集与构建/无头运行日志；`111.1-ref/` 含 0.111.1 的 `sts2.dll` 与依赖，`build-logs/` 含两版本构建、真实程序集探针与无头运行日志 | 目录 / DLL / 日志 | 约 19 MB | 本次 0.115 适配 |
+| 2026-12-11 | `07-实机测试/` | 0.115 无头实机场景：临时探针源码、`ScenarioRunner` 脚本、探针日志、场景日志与完整 stdout；覆盖未升级与升级两轮 | 目录 / C# / 日志 | 约 1.8 MB | 本次实机验收 |
 
 日志明细：`clone.log`、`extract.log`、`git_check.log`、`git_config.log`、`gitlog.log`、
 `list_loc.log`、`list_out.log`、`lsr.log`、`push.log`、`repo_check.log`、`repo_content.log`、`verify.log`。
@@ -24,6 +25,7 @@
 | `04-历史版本源码/` | 已发布版本的源码快照（只读，不据其构建） |
 | `05-工坊分支调整/` | Steam 工坊分支元数据查询与提交工具及其日志 |
 | `06-115适配/` | v0.115 对照程序集与构建/无头运行日志（探针构建已清理） |
+| `07-实机测试/` | 0.115 无头实机场景的探针源码、脚本与日志；探针 mod 已移出游戏目录 |
 
 ## 清理建议
 
@@ -49,3 +51,6 @@
 - `06-115适配/` 的 `standalone-probe/`、`standalone-probe-111/`、`probe/`、`probe-mod/`、
   `probe-installed/` 与 `release-staging/` 已移入 Windows 回收站，共约 53.5 MB。
 - 保留 `111.1-ref/`（0.111.1 对照程序集，18 MB）与 `build-logs/`（构建与无头运行日志，871 KB）。
+- `07-实机测试/` 的临时探针 mod 已从游戏 `mods/BrightestFlameProbe/` 移入 Windows 回收站；
+  4 个 `sts2_community_stats/contributions/*probe-*` 统计目录同时移入回收站。
+  探针源码、场景脚本与两轮日志保留，作为 0.115 实机验收证据。
