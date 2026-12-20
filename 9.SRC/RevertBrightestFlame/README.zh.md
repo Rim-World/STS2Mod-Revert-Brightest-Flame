@@ -44,12 +44,12 @@
 
 感谢 Baselib 制作者提供的文档。
 
-## ⑥ 开源地址与联系方式
+## ⑥ 仓库地址与联系方式
 
-开源地址：https://github.com/Rim-World/STS2Mod-Revert-Brightest-Flame
+仓库地址：https://github.com/Rim-World/STS2Mod-Revert-Brightest-Flame
 
 你可以直接在评论区提出你的意见与反馈，也可以在 GitHub 上提交 issue 和 PR。
 
-该仓库中提供了完整的开发文档与开发过程记录，并以MIT协议开源。
+该仓库中提供了完整的开发文档与开发过程记录。本项目原创代码与文档采用 [MITNC-1.0（MIT + No Claude）](https://github.com/the-shop/mitnc) 许可，全文见 [LICENSE](../../LICENSE)。该许可基于 MIT 风格条款，排除了 Anthropic, PBC 及其关联方，并要求衍生作品保留相同的排除条款；它是源码可用许可，不是 OSI 认可的开源许可。
 
 如果本项目放弃维护，你可以直接进行二次开发。

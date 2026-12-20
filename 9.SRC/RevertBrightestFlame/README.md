@@ -46,12 +46,12 @@ Thanks to the Slay the Spire 2 team for their efforts to make modding easier for
 
 Thanks to the Baselib developers for their documentation.
 
-## 6\. Open-Source Repository & Contact
+## 6\. Repository & Contact
 
-Open-source repository: https://github.com/Rim-World/STS2Mod-Revert-Brightest-Flame
+Repository: https://github.com/Rim-World/STS2Mod-Revert-Brightest-Flame
 
 You can leave your comments and feedback in the comment section, or submit issues and pull requests on GitHub.
 
-The repository provides complete development documentation and development process records, and is open-sourced under the MIT License.
+The repository provides complete development documentation and development process records. The project's original code and documentation are released under the [MITNC-1.0 (MIT + No Claude)](https://github.com/the-shop/mitnc) license; see [LICENSE](../../LICENSE) for the full text. MITNC-1.0 is a source-available license, not an OSI-approved open-source license.
 
 If this project is abandoned, you can directly carry out secondary development.
